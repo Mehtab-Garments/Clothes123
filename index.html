@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Social Meta Tags -->
+  <title>Mehtab Garments | Premium Pakistani Women's Fashion & AI Try-On</title>
+  <meta name="description" content="Explore Mehtab Garments' luxury lawn, winter velvet shawls, festive party wear, and formal embroidered suits. Try on outfits virtually using our advanced AI Try-On tool.">
+  <meta name="keywords" content="Pakistani ladies suits, designer lawn, winter velvet shawls, Mehtab Garments, AI virtual try-on, lawn collection, bridal wear, pret clothes Pakistan">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mehtabgarments.com/">
+  <meta property="og:title" content="Mehtab Garments | Luxury Pakistani Women's Clothing">
+  <meta property="og:description" content="Discover premium embroidered suits, pret coordinates, and festive dresses. Experience realistic AI Try-On virtually from your device.">
+  <meta property="og:image" content="images/tryon_banner.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Mehtab Garments | Premium Pakistani Fashion">
+  <meta property="twitter:description" content="Try on luxury lawn & bridal collections instantly using our virtual AI fitting assistant.">
+  <meta property="twitter:image" content="images/tryon_banner.jpg">
+  
+  <!-- FontAwesome & CSS Stylesheet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+  <!-- 2. STICKY NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo-wrapper" data-view="home-view" id="nav-logo-btn">
+        <img src="logo.png.png" alt="Mehtab Garments Logo" class="brand-logo-img">
+        <span class="logo-text">Mehtab<span>Garments</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active" data-view="home-view">Home</a>
+        <a href="#catalog" class="nav-link" data-view="catalog-view" data-cat="all">Collections</a>
+        <a href="#catalog-new" class="nav-link" data-view="catalog-view" data-sub="New Arrivals">New Arrivals</a>
+        <a href="#tryon-standalone" class="nav-link" data-view="tryon-standalone-view">AI Try-On</a>
+        <a href="#about" class="nav-link" data-view="about-view">About Us</a>
+        <a href="#reviews" class="nav-link" data-view="reviews-view">Reviews</a>
+        <a href="#contact" class="nav-link" data-view="contact-view">Contact</a>
+      </nav>
+
+      <!-- Action Button Group (Search, User, Cart, Hamburger) -->
+      <div class="navbar-actions">
+        <!-- Search trigger -->
+        <button class="nav-action-btn" id="search-trigger-btn" aria-label="Open Search Panel">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <!-- Account dashboard or login -->
+        <button class="nav-action-btn" id="auth-trigger-btn" aria-label="User Account Dashboard">
+          <i class="fa-solid fa-user"></i>
+        </button>
+        <!-- Wishlist -->
+        <button class="nav-action-btn" id="wishlist-trigger-btn" aria-label="View Wishlist">
+          <i class="fa-solid fa-heart"></i>
+          <span class="badge" id="wishlist-badge-count">0</span>
+        </button>
+        <!-- Cart Drawer Trigger -->
+        <button class="nav-action-btn" id="cart-trigger-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cart-badge-count">0</span>
+        </button>
+        <!-- Mobile hamburger menu -->
+        <div class="hamburger" id="hamburger-menu-btn" aria-label="Toggle Mobile Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 3. MOBILE SIDEBAR DRAWER -->
+  <aside class="mobile-sidebar" id="mobile-sidebar" aria-hidden="true">
+    <div class="mobile-sidebar-header">
+      <span class="logo">Mehtab<span>Garments</span></span>
+      <button class="close-sidebar-btn" id="close-sidebar-btn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link active" data-view="home-view">Home</a>
+      <a href="#catalog" class="mobile-nav-link" data-view="catalog-view" data-cat="all">Collections</a>
+      <a href="#catalog-new" class="mobile-nav-link" data-view="catalog-view" data-sub="New Arrivals">New Arrivals</a>
+      <a href="#tryon-standalone" class="mobile-nav-link" data-view="tryon-standalone-view">AI Try-On</a>
+      <a href="#about" class="mobile-nav-link" data-view="about-view">About Us</a>
+      <a href="#reviews" class="mobile-nav-link" data-view="reviews-view">Reviews</a>
+      <a href="#contact" class="mobile-nav-link" data-view="contact-view">Contact</a>
+    </nav>
+    <div class="mobile-sidebar-footer">
+      <div class="mobile-action-buttons">
+        <button class="mobile-action-btn" id="mobile-search-btn" aria-label="Open Search Panel">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span>Search</span>
+        </button>
+        <button class="mobile-action-btn" id="mobile-auth-btn" aria-label="User Account Dashboard">
+          <i class="fa-solid fa-user"></i>
+          <span>Account</span>
+        </button>
+        <button class="mobile-action-btn" id="mobile-wishlist-btn" aria-label="View Wishlist">
+          <i class="fa-solid fa-heart"></i>
+          <span>Wishlist</span>
+        </button>
+        <button class="mobile-action-btn" id="mobile-cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>Cart</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <!-- 4. MAIN SINGLE PAGE VIEW CONTAINER -->
+  <main id="main-content">
+
+    <!-- ================= HOME VIEW ================= -->
+    <section id="home-view" class="view-panel">
+      
+      <!-- Hero Section -->
+      <section class="hero">
+        <canvas class="hero-particles" id="hero-canvas"></canvas>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-tagline">Luxurious Couture</span>
+            <h1 class="hero-title">Elegance<br><span>Perfected</span></h1>
+            <p class="hero-description">Experience luxury Pakistani ladies' fashion crafted with immaculate embroideries and premium fabrics. Try outfits virtually on yourself right now.</p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary" id="hero-shop-btn">Shop Collection</button>
+              <button class="btn btn-secondary" id="hero-tryon-btn">Try With AI</button>
+            </div>
+          </div>
+          <div class="hero-visuals">
+            <div class="hero-image-wrapper">
+              <img src="images/hero_model.jpg" alt="Beautiful model in luxury Pakistani embroidered suit" id="hero-main-model-img">
+            </div>
+            <!-- Floating 3D Cards -->
+            <div class="floating-card floating-card-1 glass">
+              <img src="images/product_p1_model.jpg" alt="Lawn dress detail" id="float-card-1-img">
+              <div class="floating-card-info">
+                <h4>Signature Lawn</h4>
+                <p>New Season</p>
+              </div>
+            </div>
+            <div class="floating-card floating-card-2 glass">
+              <img src="images/product_p2_model.jpg" alt="Velvet dress detail" id="float-card-2-img">
+              <div class="floating-card-info">
+                <h4>Velvet Royal</h4>
+                <p>Best Sellers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+  <!-- 1. TOP ANNOUNCEMENT BAR (MARQUEE SLIDER) -->
+  <div class="promo-bar" aria-label="Store Announcements">
+    <div class="promo-slider-track">
+      <span>✨ Welcome to Mehtab Garments - Premium Pakistani Ladies' Fashion ✨</span>
+      <span>📷 Virtual AI Try-On Live! Upload your photo & test our collections instantly! 📷</span>
+      <span>🚚 Free Shipping nationwide on all orders above Rs. 5,000! 🚚</span>
+    </div>
+  </div> 
+      <!-- Featured Collections categories grid -->
+      <section class="section-padding">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Exquisite Fabrics</span>
+            <h2 class="section-title">Shop by Collections</h2>
+            <p>Select from our rich seasonal and craft categories tailored to perfection.</p>
+          </div>
+          <div class="categories-grid" id="featured-categories-container">
+            <!-- Dynamically populated categories -->
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals Grid -->
+      <section class="section-padding" style="background-color: var(--color-beige);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Latest Additions</span>
+            <h2 class="section-title">Trending New Arrivals</h2>
+            <p>Upgrade your wardrobe with our hot-off-the-loom embroidered lawn and festive pret suites.</p>
+          </div>
+          <div class="products-grid" id="new-arrivals-grid-container">
+            <!-- Dynamically populated product cards -->
+          </div>
+          <div class="text-center mt-4">
+            <button class="btn btn-primary" id="view-all-new-btn">View All New Arrivals</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promotional Banner Section -->
+      <section class="section-padding">
+        <div class="container">
+          <div class="offer-banner">
+            <div class="offer-banner-grid">
+              <div class="offer-banner-content">
+                <span class="offer-banner-tag">E-FITTING REVOLUTION</span>
+                <h2 class="offer-banner-title">Virtual AI<br>Drape Try-On</h2>
+                <p class="offer-banner-desc">Say goodbye to guesswork. Upload your photo and our advanced AI engine will analyze your silhouette and skin tone, wrapping the selected suit realistically in seconds.</p>
+                <button class="btn btn-white" id="banner-try-btn"><i class="fa-solid fa-wand-magic-sparkles mr-2"></i>Launch Simulator</button>
+              </div>
+              <div class="offer-banner-image">
+                <img src="images/tryon_banner.jpg" alt="Try on model demonstration" id="tryon-banner-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers -->
+      <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Customer Favorites</span>
+            <h2 class="section-title">Mehtab Best Sellers</h2>
+            <p>Discover the luxurious sets that our shoppers are ordering across the country.</p>
+          </div>
+          <div class="products-grid" id="bestsellers-grid-container">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ================= CATALOG VIEW (Collections, Filter & Search) ================= -->
+    <section id="catalog-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <!-- Search bar inside catalog page -->
+        <div class="search-container-box">
+          <div class="search-input-wrapper">
+            <button class="search-icon-btn" id="voice-search-btn" title="Search with Voice"><i class="fa-solid fa-microphone"></i></button>
+            <input type="text" placeholder="Search lawn suits, velvet shawls, pret shirts, raw silks..." id="catalog-search-input">
+            <button class="search-icon-btn" id="image-search-btn" title="Search with Image"><i class="fa-solid fa-camera"></i></button>
+            <button class="search-icon-btn" id="execute-search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+          <div class="search-suggestions-dropdown" id="search-suggestions">
+            <!-- Autocomplete suggestions -->
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          
+          <!-- Filter Sidebar -->
+          <aside class="filters-sidebar">
+            <div class="filter-section">
+              <h3 class="filter-title">Price Range (PKR)</h3>
+              <div class="price-range-wrapper">
+                <input type="range" min="3000" max="30000" step="500" value="30000" class="price-slider" id="price-range-slider">
+                <div class="price-values">
+                  <span>Rs. 3,000</span>
+                  <span id="price-slider-value">Rs. 30,000</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="filter-section">
+              <h3 class="filter-title">Category</h3>
+              <div class="filter-options-list" id="category-filter-list">
+                <!-- populates check lists -->
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3 class="filter-title">Sizes</h3>
+              <div class="size-options" id="size-filter-list">
+                <!-- XS, S, M, L, XL buttons -->
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3 class="filter-title">Fabric Type</h3>
+              <div class="filter-options-list" id="fabric-filter-list">
+                <!-- lawn, chiffon, velvet, linen -->
+              </div>
+            </div>
+
+            <button class="clear-filters-btn" id="clear-filters-btn">Clear All Filters</button>
+          </aside>
+
+          <!-- Product Grid Area -->
+          <div class="catalog-main">
+            <div class="catalog-top-bar">
+              <span class="results-count" id="catalog-results-count">Showing 0 products</span>
+              <div class="sort-select-wrapper">
+                <label for="sort-dropdown">Sort By:</label>
+                <select id="sort-dropdown" class="sort-select">
+                  <option value="popularity">Popularity</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Rating</option>
+                  <option value="newest">New Arrivals</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="products-grid" id="catalog-products-grid">
+              <!-- filtered items -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT DETAILS VIEW ================= -->
+    <section id="details-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <button class="btn-text mb-4" id="back-to-catalog-btn"><i class="fa-solid fa-arrow-left mr-2"></i> Back to Collections</button>
+        
+        <div class="details-grid">
+          
+          <!-- Left: Image carousel with 360 viewer option -->
+          <div class="details-visuals">
+            <div class="details-main-image-container" id="details-main-image-container">
+              <img src="" alt="Main product" class="details-main-image" id="details-main-image">
+              <div class="view-360-indicator" id="details-360-trigger">
+                <i class="fa-solid fa-arrows-spin"></i> Drag to View 360°
+              </div>
+            </div>
+            <div class="details-thumbnails" id="details-thumbnails-container">
+              <!-- thumbs -->
+            </div>
+          </div>
+
+          <!-- Right: Details details -->
+          <div class="details-info">
+            <span class="details-category" id="details-category-txt">Lawn Collection</span>
+            <h1 class="details-title" id="details-title-txt">Product Name</h1>
+            
+            <div class="details-meta">
+              <div class="details-rating">
+                <i class="fa-solid fa-star"></i>
+                <span id="details-rating-val">4.9</span>
+                <span class="details-rating-count" id="details-rating-count-txt">(24 Reviews)</span>
+              </div>
+              <span class="details-stock-status in-stock" id="details-stock-status-txt">In Stock</span>
+            </div>
+
+            <div class="details-price-wrapper">
+              <span class="details-price" id="details-price-txt">Rs. 0</span>
+              <span class="details-old-price hidden" id="details-old-price-txt">Rs. 0</span>
+              <span class="details-discount-badge hidden" id="details-discount-badge-txt">-15% Off</span>
+            </div>
+
+            <p class="details-desc" id="details-desc-txt">Luxury description content.</p>
+
+            <!-- Color Bubble selector -->
+            <div class="selector-group">
+              <span class="selector-label">Available Colors:</span>
+              <div class="color-options" id="details-color-bubbles">
+                <!-- bubbles -->
+              </div>
+            </div>
+
+            <!-- Size selector -->
+            <div class="selector-group">
+              <div class="selector-label">
+                <span>Select Size:</span>
+                <button class="size-chart-btn" id="size-chart-trigger">Size Guide</button>
+              </div>
+              <div class="size-options" id="details-size-boxes">
+                <!-- S, M, L -->
+              </div>
+            </div>
+
+            <!-- Quantity & Actions -->
+            <div class="purchase-row">
+              <div class="quantity-control">
+                <button class="quantity-btn" id="qty-decrement-btn">-</button>
+                <span class="quantity-val" id="details-qty-val">1</span>
+                <button class="quantity-btn" id="qty-increment-btn">+</button>
+              </div>
+              <button class="btn btn-primary details-purchase-btn" id="details-add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+              <button class="btn btn-secondary" id="details-tryon-btn-cta"><i class="fa-solid fa-wand-magic-sparkles"></i> Try With AI</button>
+            </div>
+
+            <!-- Details tab listings -->
+            <div class="details-tabs">
+              <div class="tab-headers">
+                <button class="tab-header active" data-tab="tab-fabric">Fabric Details</button>
+                <button class="tab-header" data-tab="tab-care">Care Instructions</button>
+                <button class="tab-header" data-tab="tab-delivery">Shipping & Return</button>
+              </div>
+              <div class="tab-contents">
+                <div class="tab-panel active" id="tab-fabric">
+                  <table style="width: 100%; font-size: 0.9rem;" id="details-fabric-table">
+                    <!-- table -->
+                  </table>
+                </div>
+                <div class="tab-panel" id="tab-care">
+                  <p id="details-care-txt">Care instructions details.</p>
+                </div>
+                <div class="tab-panel" id="tab-delivery">
+                  <p><strong>Standard Shipping:</strong> Free delivery across Pakistan on orders above Rs. 5000. Orders delivered in 3-5 business days. Cash on delivery and secure online transfers available.</p>
+                  <p class="mt-4"><strong>Return Policy:</strong> Easy 7-day returns for unstitched fabric in original packaging. No returns on customized stitching garments.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Custom Reviews Tab Details -->
+        <div class="section-padding" style="margin-top: 50px; border-top: 1px solid rgba(27, 67, 50, 0.08);">
+          <div class="section-header">
+            <span class="section-subtitle">Verified Feedback</span>
+            <h2 class="section-title">Customer Reviews</h2>
+          </div>
+          
+          <div class="reviews-summary-card">
+            <div class="reviews-score-big">
+              <span class="reviews-score-number" id="review-summary-score">4.9</span>
+              <div class="reviews-stars-row" id="review-summary-stars-row">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>Based on <span id="review-summary-total-count">0</span> ratings</p>
+            </div>
+            
+            <div class="reviews-bar-chart">
+              <div class="reviews-bar-row">
+                <span class="reviews-bar-stars">5 Star</span>
+                <div class="reviews-bar-fill-bg"><div class="reviews-bar-fill" style="width: 90%;"></div></div>
+                <span>90%</span>
+              </div>
+              <div class="reviews-bar-row">
+                <span class="reviews-bar-stars">4 Star</span>
+                <div class="reviews-bar-fill-bg"><div class="reviews-bar-fill" style="width: 8%;"></div></div>
+                <span>8%</span>
+              </div>
+              <div class="reviews-bar-row">
+                <span class="reviews-bar-stars">3 Star</span>
+                <div class="reviews-bar-fill-bg"><div class="reviews-bar-fill" style="width: 2%;"></div></div>
+                <span>2%</span>
+              </div>
+              <div class="reviews-bar-row">
+                <span class="reviews-bar-stars">2 Star</span>
+                <div class="reviews-bar-fill-bg"><div class="reviews-bar-fill" style="width: 0%;"></div></div>
+                <span>0%</span>
+              </div>
+              <div class="reviews-bar-row">
+                <span class="reviews-bar-stars">1 Star</span>
+                <div class="reviews-bar-fill-bg"><div class="reviews-bar-fill" style="width: 0%;"></div></div>
+                <span>0%</span>
+              </div>
+            </div>
+
+            <div class="reviews-submit-btn-box">
+              <p class="mb-4">Bought this product? Share your experience!</p>
+              <button class="btn btn-outline" id="write-review-btn">Write a Review</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Reviews List -->
+          <div class="reviews-list" id="product-reviews-list">
+            <!-- reviews -->
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= STANDALONE AI TRY-ON VIEW ================= -->
+    <section id="tryon-standalone-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-subtitle">AI Fitting Room</span>
+          <h2 class="section-title">Virtual AI Try-On Studio</h2>
+          <p>Select any signature suit below, upload your picture, and watch the AI seamlessly adjust it to your fit.</p>
+        </div>
+
+        <div class="tryon-modal-box" style="height: 75vh; border: 1px solid rgba(27, 67, 50, 0.1);">
+          <div class="tryon-modal-content">
+            
+            <!-- Sandbox (Before/After Slider) -->
+            <div class="tryon-sandbox">
+              <!-- Default Image Uploader -->
+              <div class="tryon-uploader-area" id="standalone-uploader">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <h4>Upload Your Portrait Photo</h4>
+                <p>Support PNG, JPG, JPEG. Ensure clear facial view and good lighting.</p>
+                <div class="tryon-upload-choices">
+                  <button class="tryon-choice-btn" id="standalone-file-btn"><i class="fa-solid fa-folder-open"></i> Gallery</button>
+                  <button class="tryon-choice-btn" id="standalone-camera-btn"><i class="fa-solid fa-camera"></i> Camera</button>
+                </div>
+                <input type="file" id="standalone-file-input" class="hidden" accept="image/*">
+              </div>
+
+              <!-- Scanning Overlay -->
+              <div class="tryon-scanning-overlay" id="standalone-scanning-overlay">
+                <div class="scanning-circle"></div>
+                <div class="scanning-laser-line"></div>
+                <h3>AI Model Analyzing</h3>
+                <p class="scanning-step-text" id="standalone-scan-status">Detecting silhouette shape...</p>
+              </div>
+
+              <!-- Before/After slider -->
+              <div class="tryon-compare-container" id="standalone-compare-container">
+                <div class="tryon-img-slide tryon-img-before">
+                  <img src="" alt="Customer uploaded image" id="standalone-img-before-view">
+                  <span class="tryon-compare-label tryon-compare-label-before">Before (You)</span>
+                </div>
+                <div class="tryon-img-slide tryon-img-after" id="standalone-img-after-slide">
+                  <img src="" alt="Customer dressed model" id="standalone-img-after-view">
+                  <span class="tryon-compare-label tryon-compare-label-after">After (AI Fit)</span>
+                </div>
+                <input type="range" min="0" max="100" value="50" class="tryon-compare-slider" id="standalone-compare-slider">
+              </div>
+
+              <div class="tryon-actions-panel hidden" id="standalone-actions-panel">
+                <button class="tryon-choice-btn" id="standalone-download-btn"><i class="fa-solid fa-download"></i> Download Fit</button>
+                <button class="tryon-choice-btn" id="standalone-share-btn"><i class="fa-solid fa-share-nodes"></i> Share Fit</button>
+                <button class="tryon-choice-btn" id="standalone-retry-btn" style="color: #d63031;"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+              </div>
+            </div>
+
+            <!-- Right Sidebar: Suit Selection + Styling Assistant -->
+            <div class="tryon-assistant-panel">
+              <div class="assistant-title-row">
+                <i class="fa-solid fa-shirt"></i>
+                <h3>Select Dress to Try</h3>
+              </div>
+              
+              <!-- Mini horizontal selection of products -->
+              <div class="selector-group">
+                <div style="display: flex; gap: 10px; overflow-x: auto; padding-bottom: 10px;" id="standalone-dress-pickers">
+                  <!-- dynamically filled products -->
+                </div>
+              </div>
+
+              <div id="standalone-assistant-result" class="hidden">
+                <div class="assistant-title-row">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  <h3>AI Stylist Feedback</h3>
+                </div>
+
+                <div class="assistant-confidence-gauge">
+                  <span class="confidence-title">AI Compatibility Score</span>
+                  <div class="confidence-bar-bg"><div class="confidence-bar-fill" id="standalone-confidence-bar"></div></div>
+                  <span class="confidence-score-val" id="standalone-confidence-val">98%</span>
+                </div>
+
+                <div class="assistant-specs-list">
+                  <div class="assistant-spec-item"><span>Ideal Size</span><span id="ai-size-txt">Medium (M)</span></div>
+                  <div class="assistant-spec-item"><span>Skin Tone Harmony</span><span id="ai-skintone-txt">Warm / Radiant</span></div>
+                  <div class="assistant-spec-item"><span>Matching Bag</span><span id="ai-bag-txt">Gold Metallic Clutch</span></div>
+                  <div class="assistant-spec-item"><span>Matching Shoes</span><span id="ai-shoes-txt">Beige Velvet Khussa</span></div>
+                  <div class="assistant-spec-item"><span>Ideal Dupatta Wrap</span><span id="ai-dupatta-txt">Shoulder Drape Drape</span></div>
+                </div>
+
+                <div class="assistant-tips mt-4">
+                  <h5>Fashion Tip</h5>
+                  <p id="ai-tip-txt">Pair with dangling emerald earrings to highlight the gorgeous neckline embroidery.</p>
+                </div>
+              </div>
+
+              <div id="standalone-assistant-prompt" class="text-center" style="margin-top: 40px;">
+                <p>Upload your picture and pick a dress to activate our AI Stylist feedback report.</p>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= USER DASHBOARD VIEW ================= -->
+    <section id="dashboard-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <div class="dashboard-grid">
+          
+          <!-- Sidebar -->
+          <aside class="dashboard-sidebar">
+            <div class="dashboard-user-card">
+              <div class="dashboard-avatar" id="dash-avatar-circle">M</div>
+              <h3 class="dashboard-username" id="dash-username-txt">Muhammad Musab</h3>
+              <p class="dashboard-useremail" id="dash-useremail-txt">muhammadmusabmehtab1@gmail.com</p>
+            </div>
+            <nav class="dashboard-menu">
+              <button class="dashboard-menu-btn active" data-dash="dash-history"><i class="fa-solid fa-box-open"></i> Order History</button>
+              <button class="dashboard-menu-btn" data-dash="dash-track"><i class="fa-solid fa-truck-ramp-box"></i> Live Order Tracker</button>
+              <button class="dashboard-menu-btn" data-dash="dash-wishlist"><i class="fa-solid fa-heart"></i> My Wishlist</button>
+              <button class="dashboard-menu-btn" data-dash="dash-addresses"><i class="fa-solid fa-map-location-dot"></i> Saved Addresses</button>
+              <button class="dashboard-menu-btn" id="dash-logout-btn" style="color: #d63031;"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+            </nav>
+          </aside>
+
+          <!-- Content Dashboard Box -->
+          <div class="dashboard-content-box">
+            
+            <!-- Subview: Order History -->
+            <div class="dashboard-panel active" id="dash-history">
+              <h2 class="dashboard-view-header">My Order History</h2>
+              <div class="order-history-list" id="order-history-list-container">
+                <!-- dynamically loaded -->
+              </div>
+            </div>
+
+            <!-- Subview: Live Order Tracker -->
+            <div class="dashboard-panel" id="dash-track">
+              <h2 class="dashboard-view-header">Live Order Tracker</h2>
+              <div class="search-input-wrapper mb-4">
+                <input type="text" placeholder="Enter Order ID (e.g. MEHTAB-2045)" id="tracker-order-id-input">
+                <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem;" id="track-order-submit-btn">Track Order</button>
+              </div>
+              <div id="tracker-not-found" class="text-center mt-4">
+                <p>Enter your order ID above to see real-time delivery status.</p>
+              </div>
+              <div id="tracker-stepper-container" class="hidden">
+                <h3 id="tracker-display-id" class="mb-4" style="color: var(--color-forest)">Order Status: MEHTAB-2045</h3>
+                <div class="tracking-stepper">
+                  <div class="tracking-step" id="step-placed">
+                    <div class="tracking-step-dot">1</div>
+                    <span class="tracking-step-label">Order Placed</span>
+                  </div>
+                  <div class="tracking-step" id="step-processed">
+                    <div class="tracking-step-dot">2</div>
+                    <span class="tracking-step-label">Processed</span>
+                  </div>
+                  <div class="tracking-step" id="step-shipped">
+                    <div class="tracking-step-dot">3</div>
+                    <span class="tracking-step-label">Shipped</span>
+                  </div>
+                  <div class="tracking-step" id="step-delivered">
+                    <div class="tracking-step-dot">4</div>
+                    <span class="tracking-step-label">Delivered</span>
+                  </div>
+                </div>
+                <div class="mt-4 p-4 glass" style="border-radius: 16px;">
+                  <p><strong>Tracking Logistics:</strong> Call Courier Service Pakistan</p>
+                  <p><strong>Estimated Arrival:</strong> 2-3 Business Days</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subview: Wishlist -->
+            <div class="dashboard-panel" id="dash-wishlist">
+              <h2 class="dashboard-view-header">My Wishlist</h2>
+              <div class="products-grid" id="dashboard-wishlist-container">
+                <!-- wishlist items -->
+              </div>
+            </div>
+
+            <!-- Subview: Addresses -->
+            <div class="dashboard-panel" id="dash-addresses">
+              <h2 class="dashboard-view-header">Saved Addresses</h2>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="p-4 glass" style="border-radius: 16px; position: relative;">
+                  <h4 style="color: var(--color-forest)">Default Shipping Address</h4>
+                  <p class="mt-4" id="address-block-name">Muhammad Musab</p>
+                  <p id="address-block-address">Mehtab Garments Factory Outlet, Tariq Road</p>
+                  <p id="address-block-city">Karachi, Sindh</p>
+                  <p id="address-block-phone">0300-1234567</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CHECKOUT VIEW ================= -->
+    <section id="checkout-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <div class="checkout-grid">
+          
+          <!-- Shipping Form -->
+          <div class="checkout-form-box">
+            <h2 class="checkout-step-title">1. Shipping Address</h2>
+            <form id="checkout-shipping-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="check-fullname">Full Name *</label>
+                  <input type="text" id="check-fullname" required value="Muhammad Musab">
+                </div>
+                <div class="form-group">
+                  <label for="check-phone">Phone Number *</label>
+                  <input type="tel" id="check-phone" required value="0300-1234567">
+                </div>
+              </div>
+              <div class="form-grid single mt-4">
+                <div class="form-group">
+                  <label for="check-address">Delivery Address *</label>
+                  <input type="text" id="check-address" required value="Mehtab Garments Outlet, Tariq Road">
+                </div>
+              </div>
+              <div class="form-grid mt-4">
+                <div class="form-group">
+                  <label for="check-city">City *</label>
+                  <input type="text" id="check-city" required value="Karachi">
+                </div>
+                <div class="form-group">
+                  <label for="check-province">Province *</label>
+                  <select id="check-province" required>
+                    <option value="Sindh">Sindh</option>
+                    <option value="Punjab">Punjab</option>
+                    <option value="KPK">Khyber Pakhtunkhwa (KPK)</option>
+                    <option value="Balochistan">Balochistan</option>
+                    <option value="Islamabad">Islamabad Capital Territory</option>
+                  </select>
+                </div>
+              </div>
+
+              <h2 class="checkout-step-title mt-4">2. Payment Method</h2>
+              <div class="payment-methods-grid">
+                <div class="payment-method-card active" data-pay="cod">
+                  <i class="fa-solid fa-hand-holding-dollar"></i>
+                  <span>Cash on Delivery</span>
+                </div>
+                <div class="payment-method-card" data-pay="easypaisa">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                  <span>EasyPaisa/JazzCash</span>
+                </div>
+                <div class="payment-method-card" data-pay="card">
+                  <i class="fa-solid fa-credit-card"></i>
+                  <span>Debit / Credit Card</span>
+                </div>
+              </div>
+
+              <button class="btn btn-primary mt-4" style="width: 100%; margin-top: 30px;" type="submit" id="checkout-place-order-btn">Place Order (COD)</button>
+            </form>
+          </div>
+
+          <!-- Checkout Summary -->
+          <div class="checkout-summary-box">
+            <h3 class="checkout-summary-title">Order Summary</h3>
+            <div class="checkout-summary-items" id="checkout-items-summary-list">
+              <!-- summary items -->
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:12px; border-top: 1px solid rgba(27, 67, 50, 0.08); padding-top: 16px;">
+              <div class="checkout-item-row"><span>Cart Subtotal</span><span id="check-subtotal-val">Rs. 0</span></div>
+              <div class="checkout-item-row"><span>Shipping Charges</span><span id="check-shipping-val">Rs. 250</span></div>
+              <div class="checkout-item-row"><span>GST/Sales Tax (5%)</span><span id="check-tax-val">Rs. 0</span></div>
+              <div class="checkout-item-row" style="font-weight: 700; color: var(--color-forest); font-size:1.1rem; border-top: 1px dashed rgba(27,67,50,0.1); padding-top:10px;">
+                <span>Grand Total</span>
+                <span id="check-grand-total-val">Rs. 0</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= ABOUT VIEW ================= -->
+    <section id="about-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <div class="about-grid">
+          <div>
+            <span class="section-subtitle">Heritage & Quality</span>
+            <h2 class="section-title">The Story of Mehtab</h2>
+            <p class="mt-4">Founded in the heart of Pakistan's textiles landscape, Mehtab Garments represents the finest traditions of ladies' fashion design. Every threads counts, and every weave carries the warmth of classic artisans.</p>
+            <p class="mt-4">We are dedicated to preserving heritage craft formats like block printing, hand-stitched zardozi, and floral Kashmiri embroideries, combining them with breathable contemporary fabrics to craft premium designer ensembles that evoke elegance.</p>
+            
+            <div class="about-features">
+              <div class="about-feature-box">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h4>Premium Quality</h4>
+                <p>Only the highest thread-count combed lawns and velvets.</p>
+              </div>
+              <div class="about-feature-box">
+                <i class="fa-solid fa-leaf"></i>
+                <h4>Natural Fabrics</h4>
+                <p>100% natural fibers suited perfectly to Pakistani seasons.</p>
+              </div>
+            </div>
+          </div>
+          <div style="border-radius: 30px; overflow:hidden; height:450px; box-shadow: var(--shadow-medium)">
+            <img src="images/about_showcase.jpg" alt="Tailors sewing premium fabrics" style="width:100%; height:100%; object-fit:cover;" id="about-showcase-img">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS VIEW ================= -->
+    <section id="reviews-view" class="view-panel hidden section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Testimonials</span>
+          <h2 class="section-title">Customer Wall of Love</h2>
+        </div>
+        
+        <!-- Global Reviews Board -->
+        <div class="reviews-list" id="global-reviews-board">
+          <!-- general review items -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT VIEW ================= -->
+    <section id="contact-view" class="view-panel hidden section-padding">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Our Boutiques</h2>
+        </div>
+
+        <div class="contact-grid">
+          
+          <div class="contact-info-panel">
+            <div class="contact-item-row">
+              <div class="contact-icon-wrapper"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-text-box">
+                <h4>Phone Call Support</h4>
+                <p>0300-1234567 / (021) 111-MEHTAB</p>
+              </div>
+            </div>
+            
+            <div class="contact-item-row">
+              <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-text-box">
+                <h4>Email Queries</h4>
+                <p>muhammadmusabmehtab1@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item-row">
+              <div class="contact-icon-wrapper"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="contact-text-box">
+                <h4>WhatsApp Support</h4>
+                <p>+92 300 1234567 (9:00 AM - 9:00 PM)</p>
+              </div>
+            </div>
+
+            <div class="contact-map-wrapper">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.907998638127!2d67.05436661483863!3d24.867015984050865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33eebaa964f43%3A0xa19c72e293021f15!2sTariq%20Rd%2C%20Karachi!5e0!3m2!1sen!2spk!4v1655000000000!5m2!1sen!2spk" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="checkout-form-box">
+            <h3 class="mb-4" style="color: var(--color-forest)">Send Us a Message</h3>
+            <form id="contact-message-form">
+              <div class="form-group mb-4">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" required placeholder="Musab Mehtab">
+              </div>
+              <div class="form-group mb-4">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" required placeholder="customer@gmail.com">
+              </div>
+              <div class="form-group mb-4">
+                <label for="contact-msg">Message Content</label>
+                <textarea id="contact-msg" rows="5" required style="border: 1px solid rgba(27,67,50,0.2); border-radius:12px; padding:12px; background-color: var(--color-cream); font-family:inherit;" placeholder="Inquire about custom stitching size guides or catalog stock..."></textarea>
+              </div>
+              <button class="btn btn-primary" style="width: 100%" type="submit">Send Message</button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. SHOPPING CART SLIDE DRAWER -->
+  <div class="sidebar-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Shopping Bag</h2>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+    
+    <div class="cart-items-container" id="cart-items-list-container">
+      <!-- loaded items -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-promo-row">
+        <input type="text" placeholder="Promo / Coupon Code (e.g. MEHTAB10)" id="cart-coupon-input" class="cart-promo-input">
+        <button class="btn btn-secondary" style="padding:10px 16px; font-size:0.75rem;" id="apply-coupon-btn">Apply</button>
+      </div>
+      
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="cart-summary-row"><span>Bag Subtotal</span><span id="cart-subtotal-val">Rs. 0</span></div>
+        <div class="cart-summary-row" id="cart-discount-row" style="display:none; color:#d63031;"><span>Coupon Discount</span><span id="cart-discount-val">-Rs. 0</span></div>
+        <div class="cart-summary-row"><span>Delivery Service</span><span id="cart-delivery-val">Rs. 250</span></div>
+        <div class="cart-summary-row total"><span>Grand Total</span><span id="cart-grand-total-val">Rs. 0</span></div>
+      </div>
+      
+      <button class="btn btn-primary cart-checkout-btn" id="cart-go-checkout-btn">Proceed To Checkout</button>
+    </div>
+  </aside>
+
+  <!-- 6. USER AUTHENTICATION MODAL -->
+  <div class="auth-modal" id="auth-modal">
+    <div class="auth-modal-backdrop" id="auth-modal-backdrop"></div>
+    <div class="auth-modal-box">
+      <div class="auth-modal-header">
+        <h2>Mehtab Club Account</h2>
+        <button class="close-auth-btn" id="close-auth-btn">&times;</button>
+      </div>
+      
+      <div class="auth-tabs">
+        <button class="auth-tab-btn active" id="auth-tab-login">Login</button>
+        <button class="auth-tab-btn" id="auth-tab-signup">Register</button>
+      </div>
+
+      <!-- Login Panel -->
+      <div class="auth-panel active" id="login-panel">
+        <form id="auth-login-form">
+          <div class="form-group mb-4">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" required value="muhammadmusabmehtab1@gmail.com">
+          </div>
+          <div class="form-group mb-4">
+            <label for="login-pass">Password</label>
+            <input type="password" id="login-pass" required value="password123">
+          </div>
+          <button class="btn btn-primary" style="width: 100%" type="submit">Access Account</button>
+        </form>
+      </div>
+
+      <!-- Signup Panel -->
+      <div class="auth-panel" id="signup-panel">
+        <form id="auth-signup-form">
+          <div class="form-group mb-4">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" required placeholder="Musab Mehtab">
+          </div>
+          <div class="form-group mb-4">
+            <label for="signup-email">Email Address</label>
+            <input type="email" id="signup-email" required placeholder="musab@gmail.com">
+          </div>
+          <div class="form-group mb-4">
+            <label for="signup-pass">Password</label>
+            <input type="password" id="signup-pass" required placeholder="Choose a secure password">
+          </div>
+          <button class="btn btn-primary" style="width: 100%" type="submit">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. AI TRY-ON MODAL MODAL VIEW (Quick View popups) -->
+  <div class="tryon-modal-container" id="tryon-quick-modal">
+    <div class="tryon-modal-backdrop" id="tryon-quick-backdrop"></div>
+    <div class="tryon-modal-box">
+      <div class="tryon-modal-header">
+        <h2 id="tryon-modal-title">AI Virtual Try-On: Gulbahar</h2>
+        <button class="tryon-close-btn" id="tryon-quick-close-btn">&times;</button>
+      </div>
+      <div class="tryon-modal-content">
+        
+        <!-- Sandbox -->
+        <div class="tryon-sandbox">
+          <div class="tryon-uploader-area" id="quick-uploader">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <h4>Upload Your Portrait Photo</h4>
+            <p>Ensure your body proportions and face are fully visible for high accuracy drape blending.</p>
+            <div class="tryon-upload-choices">
+              <button class="tryon-choice-btn" id="quick-file-btn"><i class="fa-solid fa-folder-open"></i> Choose File</button>
+              <button class="tryon-choice-btn" id="quick-camera-btn"><i class="fa-solid fa-camera"></i> Camera</button>
+            </div>
+            <input type="file" id="quick-file-input" class="hidden" accept="image/*">
+          </div>
+
+          <div class="tryon-scanning-overlay" id="quick-scanning-overlay">
+            <div class="scanning-circle"></div>
+            <div class="scanning-laser-line"></div>
+            <h3>Draping Selected Suit...</h3>
+            <p class="scanning-step-text" id="quick-scan-status">Aligning posture mapping...</p>
+          </div>
+
+          <!-- Compare slider -->
+          <div class="tryon-compare-container" id="quick-compare-container">
+            <div class="tryon-img-slide tryon-img-before">
+              <img src="" alt="Customer image" id="quick-img-before-view">
+              <span class="tryon-compare-label tryon-compare-label-before">Original</span>
+            </div>
+            <div class="tryon-img-slide tryon-img-after" id="quick-img-after-slide">
+              <img src="" alt="Dressed model output" id="quick-img-after-view">
+              <span class="tryon-compare-label tryon-compare-label-after">AI Dress overlay</span>
+            </div>
+            <input type="range" min="0" max="100" value="50" class="tryon-compare-slider" id="quick-compare-slider">
+          </div>
+
+          <div class="tryon-actions-panel hidden" id="quick-actions-panel">
+            <button class="tryon-choice-btn" id="quick-download-btn"><i class="fa-solid fa-download"></i> Save</button>
+            <button class="tryon-choice-btn" id="quick-share-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+            <button class="tryon-choice-btn" id="quick-retry-btn" style="color:#d63031;"><i class="fa-solid fa-arrow-rotate-left"></i> Reset</button>
+          </div>
+        </div>
+
+        <!-- Stylist assistant specs -->
+        <div class="tryon-assistant-panel">
+          <div class="assistant-title-row">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <h3>Stylist Analysis</h3>
+          </div>
+
+          <div id="quick-assistant-result" class="hidden">
+            <div class="assistant-confidence-gauge">
+              <span class="confidence-title">AI Compatibility Score</span>
+              <div class="confidence-bar-bg"><div class="confidence-bar-fill" id="quick-confidence-bar"></div></div>
+              <span class="confidence-score-val" id="quick-confidence-val">97%</span>
+            </div>
+
+            <div class="assistant-specs-list">
+              <div class="assistant-spec-item"><span>Tailored Fit</span><span id="quick-ai-size">Small (S)</span></div>
+              <div class="assistant-spec-item"><span>Dupatta Combo</span><span id="quick-ai-dupatta">Silk Neck Drape</span></div>
+              <div class="assistant-spec-item"><span>Footwear Pair</span><span id="quick-ai-shoes">Beige Block Heels</span></div>
+              <div class="assistant-spec-item"><span>Clutch Accent</span><span id="quick-ai-bag">Gold Embroidered Pouch</span></div>
+            </div>
+
+            <div class="assistant-tips mt-4">
+              <h5>Fashion Advice</h5>
+              <p id="quick-ai-tip">Recommended with a gold pendant and natural gloss makeup.</p>
+            </div>
+          </div>
+
+          <div id="quick-assistant-prompt" class="text-center" style="margin-top: 40px;">
+            <p>Upload your portrait first to receive personalized sizing, styling, and color advice.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. SIZE CHART POPUP MODAL -->
+  <div class="auth-modal" id="sizechart-modal">
+    <div class="auth-modal-backdrop" id="sizechart-backdrop"></div>
+    <div class="auth-modal-box" style="max-width: 600px;">
+      <div class="auth-modal-header">
+        <h2>Mehtab Standard Size Chart</h2>
+        <button class="close-auth-btn" id="close-sizechart-btn">&times;</button>
+      </div>
+      <div style="overflow-x: auto; margin-top:20px;">
+        <table style="width:100%; border-collapse: collapse; text-align:left; font-size:0.9rem;">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--color-forest); color: var(--color-forest); font-family:'Poppins',sans-serif; font-weight:700;">
+              <th style="padding:10px;">Size</th>
+              <th style="padding:10px;">Chest</th>
+              <th style="padding:10px;">Shoulder</th>
+              <th style="padding:10px;">Waist</th>
+              <th style="padding:10px;">Hips</th>
+              <th style="padding:10px;">Length</th>
+            </tr>
+          </thead>
+          <tbody id="size-chart-table-body">
+            <!-- loaded dynamically from data.js -->
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4" style="font-size:0.8rem; color:var(--color-gray-dark)">* Measurements are in inches. Custom tailoring measurements can be submitted via message form in customer contact panel.</p>
+    </div>
+  </div>
+
+  <!-- 9. FLOATING WHATSAPP BUTTON (FOR REGIONAL CUSTOMERS) -->
+  <a href="https://wa.me/923001234567?text=Hi%20Mehtab%20Garments,%20I'm%20interested%20in%20your%20latest%20embroidered%20suits!" class="btn-whatsapp" target="_blank" aria-label="Chat with Mehtab on WhatsApp" style="position:fixed; bottom:30px; right:30px; width:60px; height:60px; border-radius:50%; background-color:#25d366; color:white; display:flex; align-items:center; justify-content:center; font-size:2rem; box-shadow:0 4px 15px rgba(37,211,102,0.3); z-index:1000; transition:all 0.3s ease;">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      
+      <div>
+        <h3 class="footer-logo">Mehtab<span>Garments</span></h3>
+        <p style="color: rgba(250,249,246,0.6); font-size: 0.9rem; margin-bottom: 20px;">Mehtab Garments stands for timeless Pakistani couture. Bridging the gap between cultural heritage and cutting-edge fashion tech.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Collections</h4>
+        <div class="footer-links">
+          <a href="#catalog" data-view="catalog-view" data-cat="Lawn Collection">Lawn Collection</a>
+          <a href="#catalog" data-view="catalog-view" data-cat="Summer Collection">Summer Collection</a>
+          <a href="#catalog" data-view="catalog-view" data-cat="Winter Collection">Winter Collection</a>
+          <a href="#catalog" data-view="catalog-view" data-cat="Party Wear">Party Wear & Formals</a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about" data-view="about-view">Our Heritage</a>
+          <a href="#contact" data-view="contact-view">Boutique Locations</a>
+          <a href="#reviews" data-view="reviews-view">Customer Stories</a>
+          <a href="#tryon-standalone" data-view="tryon-standalone-view">AI Dressing Studio</a>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4 class="footer-title">Join The Club</h4>
+        <p>Subscribe to receive sneak previews of lawn launches, exclusive discount coupons and fashion updates.</p>
+        <form class="newsletter-form" id="newsletter-subscription-form">
+          <input type="email" placeholder="Enter email address" required aria-label="Email for Newsletter">
+          <button class="newsletter-submit-btn" type="submit">Join</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Mehtab Garments. All Rights Reserved. Crafted with Elegance.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Shipping Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Javascript File loaders -->
+  <script src="data.js"></script>
+  <script src="tryon.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
